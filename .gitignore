@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.venv/
+.env*
+!.env.example
+.maestri/
+coverage/
+out/
+*.log
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
