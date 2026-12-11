@@ -1,0 +1,726 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>moveeis.com — Inteligência de Negócios Digital • Polo Moveleiro de Ubá, MG</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F4F1EA',
+        'soft-sand': '#EBE6DC',
+        'obsidian-charcoal': '#161514',
+        'stone-charcoal': '#1E1B1A',
+        'warm-graphite': '#635D58',
+        'subdued-graphite': '#57524E',
+        'solar-amber': '#F9B800',
+        'freijo-wood': '#C49664',
+        'hairline-stone': '#DED9CF',
+        'dark-hairline': '#32302F',
+        'light-surface': '#F4F1EA',
+        'light-on-surface': '#1E1B1A',
+        'light-surface-container': '#EBE6DC',
+        'light-on-surface-container': '#1E1B1A',
+        'light-on-surface-variant': '#635D58',
+        'light-primary': '#161514',
+        'light-on-primary': '#F4F1EA',
+        'light-accent': '#F9B800',
+        'light-on-accent': '#161514',
+        'light-outline': '#DED9CF',
+        'dark-surface': '#161514',
+        'dark-on-surface': '#F4F1EA',
+        'dark-surface-container': '#1E1B1A',
+        'dark-on-surface-container': '#F4F1EA',
+        'dark-on-surface-variant': '#AEAAA9',
+        'dark-outline': '#32302F',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'md': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section-md': '96px',
+        'section-lg': '128px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'serif': ['"Instrument Serif"', 'sans-serif'],
+        'kpi': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-hero': ['68px', { lineHeight: '71px', letterSpacing: '-2.72px', fontWeight: '600' }],
+        'display-hero-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1.1px', fontWeight: '600' }],
+        'display-lg': ['56px', { lineHeight: '60px', letterSpacing: '-2.24px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.9px', fontWeight: '600' }],
+        'display-quote': ['52px', { lineHeight: '57px', letterSpacing: '-1.8px', fontWeight: '500' }],
+        'display-quote-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.75px', fontWeight: '500' }],
+        'serif-italic': ['68px', { lineHeight: '71px', letterSpacing: '-1.36px', fontWeight: '400' }],
+        'serif-italic-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.6px', fontWeight: '400' }],
+        'kpi-monumental': ['72px', { lineHeight: '74px', letterSpacing: '-2.88px', fontWeight: '600' }],
+        'kpi-monumental-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-1.0px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '44px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-nav': ['12px', { lineHeight: '16px', letterSpacing: '0.96px', fontWeight: '600' }],
+        'mono-eyebrow': ['12px', { lineHeight: '16px', letterSpacing: '1.1px', fontWeight: '500' }],
+        'mono-index': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'reveal': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    html { scroll-behavior: smooth; }
+    .wordmark-tilt {
+      display: inline-block;
+      transform: rotate(-18deg);
+      transform-origin: center 60%;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-solar-amber selection:text-obsidian-charcoal">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- 1. MINIMAL FIXED EDITORIAL NAVBAR -->
+    <header class="sticky top-0 z-50 bg-light-surface border-b border-light-outline">
+      <div class="max-w-7xl mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Left Wordmark -->
+        <a href="#" class="font-headline text-headline-sm text-obsidian-charcoal tracking-tight inline-flex items-baseline" aria-label="moveeis.com — Início">
+          <span>mov</span><span class="text-obsidian-charcoal">e</span><span class="wordmark-tilt bg-obsidian-charcoal text-solar-amber px-1 rounded-xs leading-none">e</span><span>is.com</span>
+        </a>
+
+        <!-- Center-Right Navigation -->
+        <nav aria-label="Navegação principal" class="hidden md:flex items-center gap-gutter-xl">
+          <ul data-component-id="list-interactive" data-component-type="list" data-component-variant="interactive" class="flex items-center gap-gutter-xl">
+            <li>
+              <a href="#metodo" class="font-label text-label-nav uppercase text-obsidian-charcoal hover:text-warm-graphite transition-colors duration-state-change">
+                <span data-design-text-token="label-nav">MÉTODO</span>
+              </a>
+            </li>
+            <li>
+              <a href="#categorias" class="font-label text-label-nav uppercase text-obsidian-charcoal hover:text-warm-graphite transition-colors duration-state-change">
+                <span data-design-text-token="label-nav">CATEGORIAS</span>
+              </a>
+            </li>
+            <li>
+              <a href="#resultados" class="font-label text-label-nav uppercase text-obsidian-charcoal hover:text-warm-graphite transition-colors duration-state-change">
+                <span data-design-text-token="label-nav">RESULTADOS</span>
+              </a>
+            </li>
+            <li>
+              <a href="#polo-uba" class="font-label text-label-nav uppercase text-obsidian-charcoal hover:text-warm-graphite transition-colors duration-state-change">
+                <span data-design-text-token="label-nav">POLO UBÁ</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Far Right CTA -->
+        <a href="#diagnostico" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="group inline-flex items-center gap-gutter-sm bg-transparent text-obsidian-charcoal border border-obsidian-charcoal px-gutter-lg py-gutter-sm rounded-xs font-label text-label-nav uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-obsidian-charcoal hover:text-warm-ivory">
+          <span data-design-text-token="label-nav">DIAGNÓSTICO DE CANAL</span>
+          <span aria-hidden="true" class="transition-transform duration-state-change group-hover:translate-x-1">→</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 2. HERO SECTION (Full-Viewport Editorial Composition + Bottom Hairline Curtain Bar) -->
+      <section class="bg-light-surface pt-section-sm">
+        <div class="max-w-7xl mx-auto px-page-margin pb-section-sm">
+          <!-- Top Micro-Eyebrow -->
+          <div class="flex items-center gap-gutter-md mb-gutter-xl">
+            <span class="w-8 h-0.5 bg-solar-amber inline-block" aria-hidden="true"></span>
+            <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-warm-graphite">
+              INTELIGÊNCIA DE NEGÓCIOS DIGITAL • POLO MOVELEIRO DE UBÁ, MG
+            </span>
+          </div>
+
+          <!-- Asymmetric 12-Column Swiss Editorial Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+            <!-- Left Column: Monumental H1 + Subheadline + Dual CTAs (7 cols) -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-xl">
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-hero" class="font-display text-display-hero-mobile lg:text-display-hero text-obsidian-charcoal text-balance">
+                A conexão perfeita entre fabricantes de
+                <span class="font-serif text-serif-italic-mobile lg:text-serif-italic italic font-normal text-obsidian-charcoal">móveis incríveis</span>
+                e e-commerces relevantes.
+              </h1>
+
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-subdued-graphite max-w-xl text-pretty">
+                Não entregamos apenas um canal de vendas. Estruturamos catálogo, inteligência de categorias e operação comercial de 12 meses para indústrias moveleiras escalarem no digital.
+              </p>
+
+              <!-- Dual CTAs -->
+              <div class="flex flex-wrap items-center gap-gutter-xl pt-gutter-sm">
+                <a href="#diagnostico" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="group inline-flex items-center gap-gutter-md bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md rounded-xs font-label text-label-nav uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-stone-charcoal">
+                  <span data-design-text-token="label-nav">ESTRUTURAR MINHA INDÚSTRIA</span>
+                  <span aria-hidden="true" class="text-solar-amber transition-transform duration-state-change group-hover:translate-x-1">→</span>
+                </a>
+
+                <a href="#canais" class="font-label text-label-nav uppercase text-obsidian-charcoal border-b border-obsidian-charcoal pb-gutter-xs hover:text-warm-graphite hover:border-warm-graphite transition-colors duration-state-change">
+                  <span data-design-text-token="label-nav">SOU E-COMMERCE PARCEIRO</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Museum-Grade Editorial Photo + Floating Ivory Metric Card (5 cols) -->
+            <div class="lg:col-span-5 relative">
+              <div class="overflow-hidden rounded-md border border-light-outline bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAlOckcL5fqW_eO9EIjZWccsRxqawmJ3pPGH5TG1DCdE_FwG0EVon-cooeDKVxDOl4tMmrE4WtNJo6imsumk-x3Hq0qeSjU7IDh2StnuPtoCUlt4D1myv9_HSmOgh6dIQRvxoBFT3W_gdMI0BKi9rgOUwwlaHeS1oBtzgw--MQnzjyiR7_wJvgcnFeltrl518uhfL3F2FWPkCI9OKkfsjXpRr4EUdzHNOQ52qZGUoU4SdZ_IFel7qg" alt="Aparador contemporâneo em madeira Freijó natural fabricado no Polo Moveleiro de Ubá" class="w-full h-96 object-cover">
+              </div>
+
+              <!-- Floating Ivory Card (12px radius) -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-warm-ivory border border-light-outline rounded-md p-gutter-lg shadow-lg lg:-mt-16 lg:ml-gutter-lg lg:mr-gutter-lg relative z-10 mt-gutter-md">
+                <header class="flex items-center justify-between gap-gutter-md mb-gutter-xs">
+                  <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-warm-graphite">
+                    CRESCIMENTO ANUAL DE PARCEIRO
+                  </span>
+                  <span class="w-2 h-2 rounded-full bg-solar-amber inline-block" aria-hidden="true"></span>
+                </header>
+                <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm">
+                  <p data-design-text-token="headline-md" class="font-headline text-headline-md text-obsidian-charcoal tabular-nums">
+                    +177% YoY
+                  </p>
+                  <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow text-warm-graphite tabular-nums">
+                    Score Operacional A+
+                  </span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Full-Width Hairline Curtain Bar (Floema Style) -->
+        <div class="border-y border-light-outline">
+          <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+            <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-obsidian-charcoal">
+              Produto bom exige estratégia à altura.
+            </span>
+            <a href="#metodo" data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-warm-graphite hover:text-obsidian-charcoal transition-colors duration-state-change">
+              Scroll para explorar ↓
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. SIGNATURE CHAPTER SHOWCASE — "O MÉTODO MOVEEIS" (Dark Charcoal #161514) -->
+      <section id="metodo" class="bg-dark-surface text-dark-on-surface py-section-lg border-b border-dark-outline">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <!-- Section Header -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-dark-outline items-end">
+            <div class="lg:col-span-7">
+              <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-solar-amber block mb-gutter-md">
+                O MÉTODO MOVEEIS
+              </span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-dark-on-surface text-balance">
+                Engenharia comercial para indústrias que
+                <span class="font-serif text-serif-italic-mobile lg:text-serif-italic italic font-normal text-solar-amber">constroem marca</span>.
+              </h2>
+            </div>
+            <div class="lg:col-span-5">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                Quatro capítulos estruturais que transformam capacidade fabril em receita recorrente e posicionamento sólido nos maiores canais do país.
+              </p>
+            </div>
+          </div>
+
+          <!-- Split-Screen Sticky Showcase -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl pt-gutter-xl items-start">
+            <!-- Left: 4 Numbered Chapters -->
+            <div class="lg:col-span-7 divide-y divide-dark-outline border-b border-dark-outline" id="method-chapters">
+              <!-- Chapter 01 -->
+              <button type="button" data-chapter="01" data-title="Percepção &amp; Catálogo Digital" data-desc="No online, a decisão acontece em segundos. Transformamos fichas técnicas passivas em ativos de conversão prontos para vender, não apenas estar disponíveis." class="method-chapter-btn w-full text-left py-gutter-xl flex flex-col gap-gutter-md transition-colors duration-state-change group">
+                <div class="flex items-baseline justify-between gap-gutter-md">
+                  <div class="flex items-baseline gap-gutter-lg">
+                    <span data-design-text-token="mono-index" class="font-mono text-mono-index text-solar-amber tabular-nums">01</span>
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface group-hover:text-solar-amber transition-colors">
+                      Percepção &amp; Catálogo Digital
+                    </h3>
+                  </div>
+                  <span aria-hidden="true" class="font-mono text-mono-index text-solar-amber">→</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant pl-gutter-xl max-w-xl text-pretty">
+                  No online, a decisão acontece em segundos. Transformamos fichas técnicas passivas em ativos de conversão prontos para vender, não apenas estar disponíveis.
+                </p>
+              </button>
+
+              <!-- Chapter 02 -->
+              <button type="button" data-chapter="02" data-title="Inteligência de Categorias" data-desc="Quem entende categorias, cresce mais. Mapeamos demanda real, elasticidade e posicionamento de mix para tirar sua fábrica da guerra cega por preço." class="method-chapter-btn w-full text-left py-gutter-xl flex flex-col gap-gutter-md transition-colors duration-state-change group">
+                <div class="flex items-baseline justify-between gap-gutter-md">
+                  <div class="flex items-baseline gap-gutter-lg">
+                    <span data-design-text-token="mono-index" class="font-mono text-mono-index text-dark-on-surface-variant tabular-nums">02</span>
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface group-hover:text-solar-amber transition-colors">
+                      Inteligência de Categorias
+                    </h3>
+                  </div>
+                  <span aria-hidden="true" class="font-mono text-mono-index text-dark-on-surface-variant group-hover:text-solar-amber">→</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant pl-gutter-xl max-w-xl text-pretty">
+                  Quem entende categorias, cresce mais. Mapeamos demanda real, elasticidade e posicionamento de mix para tirar sua fábrica da guerra cega por preço.
+                </p>
+              </button>
+
+              <!-- Chapter 03 -->
+              <button type="button" data-chapter="03" data-title="Conexão Comercial Curada" data-desc="Mais importante que vender, é saber para quem vender. Conectamos sua indústria aos e-commerces e marketplaces certos para o seu perfil produtivo." class="method-chapter-btn w-full text-left py-gutter-xl flex flex-col gap-gutter-md transition-colors duration-state-change group">
+                <div class="flex items-baseline justify-between gap-gutter-md">
+                  <div class="flex items-baseline gap-gutter-lg">
+                    <span data-design-text-token="mono-index" class="font-mono text-mono-index text-dark-on-surface-variant tabular-nums">03</span>
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface group-hover:text-solar-amber transition-colors">
+                      Conexão Comercial Curada
+                    </h3>
+                  </div>
+                  <span aria-hidden="true" class="font-mono text-mono-index text-dark-on-surface-variant group-hover:text-solar-amber">→</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant pl-gutter-xl max-w-xl text-pretty">
+                  Mais importante que vender, é saber para quem vender. Conectamos sua indústria aos e-commerces e marketplaces certos para o seu perfil produtivo.
+                </p>
+              </button>
+
+              <!-- Chapter 04 -->
+              <button type="button" data-chapter="04" data-title="Operação &amp; Disciplina de 12 Meses" data-desc="Planejamento comercial só gera canal sólido quando cumprido de janeiro a dezembro. Governança contínua de score, SLA e picos como Black Friday." class="method-chapter-btn w-full text-left py-gutter-xl flex flex-col gap-gutter-md transition-colors duration-state-change group">
+                <div class="flex items-baseline justify-between gap-gutter-md">
+                  <div class="flex items-baseline gap-gutter-lg">
+                    <span data-design-text-token="mono-index" class="font-mono text-mono-index text-dark-on-surface-variant tabular-nums">04</span>
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface group-hover:text-solar-amber transition-colors">
+                      Operação &amp; Disciplina de 12 Meses
+                    </h3>
+                  </div>
+                  <span aria-hidden="true" class="font-mono text-mono-index text-dark-on-surface-variant group-hover:text-solar-amber">→</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant pl-gutter-xl max-w-xl text-pretty">
+                  Planejamento comercial só gera canal sólido quando cumprido de janeiro a dezembro. Governança contínua de score, SLA e picos como Black Friday.
+                </p>
+              </button>
+            </div>
+
+            <!-- Right: Sticky Floating Rounded Preview Card (12px radius) -->
+            <div class="lg:col-span-5 lg:sticky lg:top-28">
+              <article class="bg-dark-surface-container border border-dark-outline rounded-md overflow-hidden">
+                <div class="relative">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8M6VQkAYp9t0Ucvw9BLfNLYtjjafz6xGac_bzhiGXRtRJ3g55IP0CYR0JQzoCJPjrKzbHZcUX1BuOjET87bf9K1pi6Oz6Sf4Xjb8J4pQ_m9LnS3H1lIeAIAGzescvo9n_FNaMFRHkQ5oNrZLz3bCTXMgVN1rfAE3ytRcvZmOT0PL8w_klxElP-W4xgg-IppxUCjmBssJbRvYpPiuuAGxojXY9-iXlmqg_h7KdWKqpC692ckFhZuTl" alt="Detalhe arquitetônico de marcenaria e guarda-roupa em madeira Freijó" class="w-full h-80 object-cover">
+                  <div class="px-gutter-lg pt-gutter-lg pb-gutter-sm flex items-center justify-between border-b border-dark-outline">
+                    <span id="preview-chapter-badge" data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-solar-amber tabular-nums">
+                      CAPÍTULO 01 / 04
+                    </span>
+                    <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-dark-on-surface-variant">
+                      ARQUITETURA DE CANAL
+                    </span>
+                  </div>
+                </div>
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                  <h4 id="preview-chapter-title" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-on-surface">
+                    Percepção &amp; Catálogo Digital
+                  </h4>
+                  <p id="preview-chapter-desc" data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
+                    No online, a decisão acontece em segundos. Transformamos fichas técnicas passivas em ativos de conversão prontos para vender, não apenas estar disponíveis.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. PROVAS REAIS & IMPACTO B2B (Asymmetric 24-Column Editorial Bento on Warm Ivory #F4F1EA) -->
+      <section id="resultados" class="bg-light-surface py-section-lg border-b border-light-outline">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <!-- Section Header -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-light-outline items-end">
+            <div class="lg:col-span-8">
+              <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-warm-graphite block mb-gutter-md">
+                DADOS QUE DECIDEM
+              </span>
+              <h2 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-obsidian-charcoal text-balance">
+                Quando qualidade fabril e estratégia caminham juntas,
+                <span class="font-serif text-serif-italic-mobile lg:text-serif-italic italic font-normal">os números respondem.</span>
+              </h2>
+            </div>
+          </div>
+
+          <!-- Asymmetric 24-Column Bento Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-24 border-b border-light-outline">
+            <!-- Monumental KPI 1 (12 cols) -->
+            <div class="lg:col-span-12 py-gutter-xl lg:pr-gutter-xl lg:border-r border-b lg:border-b-0 border-light-outline flex flex-col justify-between gap-gutter-lg">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-warm-graphite">
+                  EXPANSÃO ANUAL
+                </span>
+                <span class="inline-flex items-center gap-gutter-xs font-mono text-mono-eyebrow text-obsidian-charcoal">
+                  <span class="w-2 h-2 rounded-full bg-solar-amber inline-block" aria-hidden="true"></span>
+                  <span>YOY</span>
+                </span>
+              </div>
+              <div class="flex items-baseline gap-gutter-sm">
+                <p data-design-text-token="kpi-monumental" class="font-kpi text-kpi-monumental-mobile lg:text-kpi-monumental text-obsidian-charcoal tabular-nums">
+                  +177%
+                </p>
+                <span aria-hidden="true" class="font-headline text-headline-lg text-solar-amber">↗</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-subdued-graphite max-w-md text-pretty">
+                Crescimento sobre o ano anterior em indústria moveleira parceira com operação estruturada.
+              </p>
+            </div>
+
+            <!-- Monumental KPI 2 (12 cols) -->
+            <div class="lg:col-span-12 py-gutter-xl lg:pl-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-warm-graphite">
+                  RECEITA NO CANAL DIGITAL
+                </span>
+                <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow text-warm-graphite">
+                  EXECUÇÃO CONTÍNUA
+                </span>
+              </div>
+              <div class="flex items-baseline gap-gutter-sm">
+                <p data-design-text-token="kpi-monumental" class="font-kpi text-kpi-monumental-mobile lg:text-kpi-monumental text-obsidian-charcoal tabular-nums">
+                  +89,62%
+                </p>
+                <span aria-hidden="true" class="font-headline text-headline-lg text-solar-amber">↗</span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-subdued-graphite max-w-md text-pretty">
+                Expansão consistente de receita no canal online através de inteligência de dados e execução.
+              </p>
+            </div>
+          </div>
+
+          <!-- Second Row: Featured Case Card (16 cols) + KPI 3 (8 cols) -->
+          <div class="grid grid-cols-1 lg:grid-cols-24">
+            <!-- Featured Case Card: Case CEL Móveis -->
+            <div class="lg:col-span-16 py-gutter-xl lg:pr-gutter-xl lg:border-r border-b lg:border-b-0 border-light-outline">
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container border border-light-outline rounded-md overflow-hidden grid grid-cols-1 md:grid-cols-12">
+                <div class="md:col-span-5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrdWvrd6fB6zszhkE1LOYn5m8849nTtgQ-M6yCd6mIOOUBF8qmyAC7C18JQrMrXQUyHvsH37mErd6BfD1w1SQcS2SfKl5ses4QnsFezou2gZh7Re7FNT76cSTMaVZmR9E1R2kuHDohVtxxIUBU05OcNoAQ5SXXbzEvUgiXD124MSZjrF30cL-mYFdVft1ohqpKmwg770kFpHm2JyzitwaOoE9Sx74z89Ac3Re8tAKBra1rlIh8pS1n" alt="Sala de jantar contemporânea com mesa em madeira Freijó da CEL Móveis" class="w-full h-full min-h-64 object-cover">
+                </div>
+                <div class="md:col-span-7 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+                  <header class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-warm-graphite">
+                      CASE EM DESTAQUE • POLO UBÁ
+                    </span>
+                    <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-obsidian-charcoal">
+                      Case CEL Móveis — Reconhecimento Melhor Score
+                    </h3>
+                  </header>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-subdued-graphite text-pretty">
+                    Operação validada pela tríade <strong class="font-semibold text-obsidian-charcoal">Estratégia • Processo • Operação</strong>, sustentando reputação e performance de excelência nos principais marketplaces do Brasil.
+                  </p>
+                  <footer class="pt-gutter-md border-t border-light-outline flex items-center justify-between">
+                    <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-obsidian-charcoal">
+                      Estratégia • Processo • Operação
+                    </span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-solar-amber inline-block" aria-hidden="true"></span>
+                  </footer>
+                </div>
+              </article>
+            </div>
+
+            <!-- KPI 3: 12 Meses -->
+            <div class="lg:col-span-8 py-gutter-xl lg:pl-gutter-xl flex flex-col justify-between gap-gutter-lg">
+              <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-warm-graphite">
+                GOVERNANÇA COMERCIAL
+              </span>
+              <p data-design-text-token="kpi-monumental" class="font-kpi text-kpi-monumental-mobile lg:text-kpi-monumental text-obsidian-charcoal tabular-nums">
+                12 Meses
+              </p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-subdued-graphite text-pretty">
+                Ciclo completo de planejamento e acompanhamento comercial junto à diretoria da indústria.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. INTERACTIVE EDITORIAL INDEX — "CATEGORIAS MOVELEIRAS" (Floema "As Coleções" Style) -->
+      <section id="categorias" class="bg-light-surface py-section-lg border-b border-light-outline">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-lg mb-gutter-xl">
+            <div>
+              <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-warm-graphite block mb-gutter-sm">
+                ESPECIALIZAÇÃO SETORIAL • UBÁ E REGIÃO
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-obsidian-charcoal">
+                Categorias Moveleiras
+              </h2>
+            </div>
+            <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-warm-graphite">
+              05 VERTICAIS ESTRATÉGICAS
+            </span>
+          </div>
+
+          <!-- 5 Horizontal Rows Separated by 1px Borders -->
+          <ul data-component-id="list-two-line" data-component-type="list" data-component-variant="two-line" class="border-y border-light-outline divide-y divide-light-outline" id="categories-index">
+            <!-- Row 01 -->
+            <li class="category-row group px-gutter-md py-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-soft-sand cursor-pointer">
+              <div class="flex items-baseline gap-gutter-xl">
+                <span data-design-text-token="mono-index" class="font-mono text-mono-index text-warm-graphite tabular-nums">01</span>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-obsidian-charcoal">Guarda-Roupas &amp; Modulados</span>
+              </div>
+              <div class="flex items-center gap-gutter-xl">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-warm-graphite">Alta volumetria &amp; giro nacional</span>
+                <span aria-hidden="true" class="font-headline text-headline-md text-obsidian-charcoal transition-transform duration-state-change group-hover:translate-x-1">→</span>
+              </div>
+            </li>
+
+            <!-- Row 02 (Active State Highlighted with Floating Warm Wood Furniture Thumbnail) -->
+            <li class="category-row is-active bg-soft-sand px-gutter-md py-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md transition-colors duration-state-change cursor-pointer">
+              <div class="flex items-baseline gap-gutter-xl">
+                <span data-design-text-token="mono-index" class="font-mono text-mono-index text-obsidian-charcoal tabular-nums">02</span>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-obsidian-charcoal">Cozinhas &amp; Armários</span>
+              </div>
+              <div class="flex items-center gap-gutter-xl">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-obsidian-charcoal">Inteligência de mix e ticket competitivo</span>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD0Ge2MBNngJqer9VBO6-hWyAYeC81Y31PSYQcLEbXQj7i6MmcflejEkpcEQcxBmhKlkRgA5ZIBItY6FdBhvPjlTZj5a3WZJnJeVgldcPB46FY109TrgONBVM15Iz0lYNiBZxBVNgyvbUIntRJK4y3v7fP36b0rtD2cq031irJ9DPcjWuIbhlLJHkuKXTMFEWEXY0ymnoruLjxKRmYKXv_UWqIGozVtJEbjSR2xa8o7fbE4qvyV_ztHFgo" alt="Cozinha modulada contemporânea em madeira natural" class="w-32 h-16 object-cover rounded-md border border-light-outline shadow-md hidden sm:block">
+                <span aria-hidden="true" class="font-headline text-headline-md text-obsidian-charcoal">→</span>
+              </div>
+            </li>
+
+            <!-- Row 03 -->
+            <li class="category-row group px-gutter-md py-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-soft-sand cursor-pointer">
+              <div class="flex items-baseline gap-gutter-xl">
+                <span data-design-text-token="mono-index" class="font-mono text-mono-index text-warm-graphite tabular-nums">03</span>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-obsidian-charcoal">Estofados &amp; Poltronas</span>
+              </div>
+              <div class="flex items-center gap-gutter-xl">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-warm-graphite">Percepção visual premium &amp; cadastro rico</span>
+                <span aria-hidden="true" class="font-headline text-headline-md text-obsidian-charcoal transition-transform duration-state-change group-hover:translate-x-1">→</span>
+              </div>
+            </li>
+
+            <!-- Row 04 -->
+            <li class="category-row group px-gutter-md py-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-soft-sand cursor-pointer">
+              <div class="flex items-baseline gap-gutter-xl">
+                <span data-design-text-token="mono-index" class="font-mono text-mono-index text-warm-graphite tabular-nums">04</span>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-obsidian-charcoal">Salas de Jantar, Mesas &amp; Cadeiras</span>
+              </div>
+              <div class="flex items-center gap-gutter-xl">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-warm-graphite">Curadoria para canais especializados</span>
+                <span aria-hidden="true" class="font-headline text-headline-md text-obsidian-charcoal transition-transform duration-state-change group-hover:translate-x-1">→</span>
+              </div>
+            </li>
+
+            <!-- Row 05 -->
+            <li class="category-row group px-gutter-md py-gutter-lg flex flex-col md:flex-row md:items-center justify-between gap-gutter-md transition-colors duration-state-change hover:bg-soft-sand cursor-pointer">
+              <div class="flex items-baseline gap-gutter-xl">
+                <span data-design-text-token="mono-index" class="font-mono text-mono-index text-warm-graphite tabular-nums">05</span>
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-obsidian-charcoal">Escritório &amp; Mobiliário Funcional</span>
+              </div>
+              <div class="flex items-center gap-gutter-xl">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-warm-graphite">Demanda recorrente B2C e B2B</span>
+                <span aria-hidden="true" class="font-headline text-headline-md text-obsidian-charcoal transition-transform duration-state-change group-hover:translate-x-1">→</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 6. EXECUTIVE MANIFESTO QUOTE BLOCK (Obsidian #161514 + Monumental Solar Amber #F9B800) -->
+      <section id="polo-uba" class="bg-obsidian-charcoal text-dark-on-surface py-section-lg">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+          <blockquote data-design-text-token="display-quote" class="font-display text-display-quote-mobile lg:text-display-quote text-solar-amber max-w-5xl text-balance">
+            “Produto bom não sustenta estratégia ruim. Manter a disciplina estratégica o ano inteiro é o que separa uma boa intenção de um canal digital construído.”
+          </blockquote>
+
+          <div class="pt-gutter-xl border-t border-dark-outline flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+              Diretoria Estratégica — moveeis.com • Polo Moveleiro de Ubá, MG
+            </p>
+
+            <a href="#diagnostico" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="group inline-flex items-center gap-gutter-md border border-dark-on-surface text-dark-on-surface px-gutter-lg py-gutter-md rounded-xs font-label text-label-nav uppercase tracking-wider transition-colors duration-state-change ease-state-change hover:bg-solar-amber hover:border-solar-amber hover:text-obsidian-charcoal self-start md:self-auto">
+              <span data-design-text-token="label-nav">CONHECER NOSSA TESE COMERCIAL</span>
+              <span aria-hidden="true" class="transition-transform duration-state-change group-hover:translate-x-1">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. DUAL-PATH CONVERSION SECTION ("VAMOS CRESCER JUNTOS") -->
+      <section id="diagnostico" class="bg-light-surface py-section-lg">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="mb-gutter-xl">
+            <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-warm-graphite block mb-gutter-sm">
+              VAMOS CRESCER JUNTOS
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 border-y border-light-outline">
+            <!-- Left Column: Primary — Para Indústrias e Fabricantes -->
+            <div class="py-gutter-xl lg:pr-gutter-xl lg:border-r border-b lg:border-b-0 border-light-outline flex flex-col justify-between gap-gutter-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-warm-graphite">
+                  PARA FABRICANTES DE MÓVEIS
+                </span>
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-obsidian-charcoal text-balance">
+                  Sua indústria está pronta para vender online ou só está disponível?
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-subdued-graphite max-w-lg text-pretty">
+                  Convidamos diretorias fabris do Polo de Ubá e de todo o Brasil para estruturar o ciclo comercial de 12 meses com inteligência de catálogo e governança.
+                </p>
+              </div>
+              <div>
+                <a href="#contato-industria" class="group inline-flex items-center gap-gutter-md bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md rounded-xs font-label text-label-nav uppercase tracking-wider transition-colors duration-state-change hover:bg-stone-charcoal">
+                  <span data-design-text-token="label-nav">SOLICITAR DIAGNÓSTICO DE CATÁLOGO E CANAL</span>
+                  <span aria-hidden="true" class="text-solar-amber transition-transform duration-state-change group-hover:translate-x-1">→</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Secondary — Para E-commerces Relevantes -->
+            <div id="canais" class="py-gutter-xl lg:pl-gutter-xl flex flex-col justify-between gap-gutter-xl">
+              <div class="flex flex-col gap-gutter-md">
+                <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-warm-graphite">
+                  PARA CANAIS &amp; E-COMMERCES
+                </span>
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-obsidian-charcoal text-balance">
+                  Acesse fabricantes homologados com operação e score de excelência.
+                </h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-subdued-graphite max-w-lg text-pretty">
+                  Conecte sua operação de varejo digital a indústrias com catálogo padronizado, SLA auditado e disciplina de abastecimento durante todo o ano.
+                </p>
+              </div>
+              <div>
+                <a href="#contato-ecommerce" class="group inline-flex items-center gap-gutter-md bg-transparent text-obsidian-charcoal border border-obsidian-charcoal px-gutter-lg py-gutter-md rounded-xs font-label text-label-nav uppercase tracking-wider transition-colors duration-state-change hover:bg-obsidian-charcoal hover:text-warm-ivory">
+                  <span data-design-text-token="label-nav">CONECTAR MEU E-COMMERCE</span>
+                  <span aria-hidden="true" class="transition-transform duration-state-change group-hover:translate-x-1">→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. MONUMENTAL SOLAR AMBER FOOTER (Floema Signature Colored Footer) -->
+    <footer class="bg-solar-amber text-obsidian-charcoal pt-section-md pb-gutter-xl border-t border-obsidian-charcoal">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <!-- Top Row: Large Editorial Closing Line -->
+        <div class="pb-gutter-xl border-b border-obsidian-charcoal">
+          <p data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-obsidian-charcoal max-w-3xl text-balance">
+            Made in Ubá. Movido por dados. Construído para escalar.
+          </p>
+        </div>
+
+        <!-- Middle Columns -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl py-gutter-lg">
+          <div class="md:col-span-4 flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-obsidian-charcoal">
+              NAVEGAÇÃO
+            </span>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li><a href="#metodo" data-design-text-token="body-md" class="font-body text-body-md text-obsidian-charcoal hover:underline">Método</a></li>
+              <li><a href="#categorias" data-design-text-token="body-md" class="font-body text-body-md text-obsidian-charcoal hover:underline">Categorias</a></li>
+              <li><a href="#resultados" data-design-text-token="body-md" class="font-body text-body-md text-obsidian-charcoal hover:underline">Resultados</a></li>
+              <li><a href="#diagnostico" data-design-text-token="body-md" class="font-body text-body-md text-obsidian-charcoal hover:underline">Diagnóstico</a></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-5 flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-obsidian-charcoal">
+              INSTITUCIONAL
+            </span>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li data-design-text-token="body-md" class="font-body text-body-md text-obsidian-charcoal">Ubá — Minas Gerais, Polo Moveleiro</li>
+              <li><a href="mailto:contato@moveeis.com" data-design-text-token="body-md" class="font-body text-body-md text-obsidian-charcoal hover:underline">contato@moveeis.com</a></li>
+              <li data-design-text-token="body-md" class="font-body text-body-md text-obsidian-charcoal">@moveeispontocom</li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-eyebrow" class="font-mono text-mono-eyebrow uppercase text-obsidian-charcoal">
+              LEGAL
+            </span>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li><a href="#privacidade" data-design-text-token="body-md" class="font-body text-body-md text-obsidian-charcoal hover:underline">Política de Privacidade</a></li>
+              <li><a href="#termos" data-design-text-token="body-md" class="font-body text-body-md text-obsidian-charcoal hover:underline">Termos de Uso</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Bottom Edge: Oversized Edge-to-Edge Architectural Wordmark -->
+        <div class="pt-gutter-xl border-t border-obsidian-charcoal overflow-hidden">
+          <p class="font-display text-display-hero lg:text-kpi-monumental text-obsidian-charcoal tracking-tighter leading-none select-none">
+            mov<span>e</span><span class="wordmark-tilt">e</span>is.com®
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Minimal Inline Script for Interactive Method Chapters -->
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('.method-chapter-btn');
+      var badgeEl = document.getElementById('preview-chapter-badge');
+      var titleEl = document.getElementById('preview-chapter-title');
+      var descEl = document.getElementById('preview-chapter-desc');
+
+      if (!buttons.length || !badgeEl || !titleEl || !descEl) return;
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var num = btn.getAttribute('data-chapter');
+          var title = btn.getAttribute('data-title');
+          var desc = btn.getAttribute('data-desc');
+
+          badgeEl.textContent = 'CAPÍTULO ' + num + ' / 04';
+          titleEl.textContent = title;
+          descEl.textContent = desc;
+
+          buttons.forEach(function (other) {
+            var idxSpan = other.querySelector('span[data-design-text-token="mono-index"]');
+            if (idxSpan) {
+              if (other === btn) {
+                idxSpan.classList.remove('text-dark-on-surface-variant');
+                idxSpan.classList.add('text-solar-amber');
+              } else {
+                idxSpan.classList.remove('text-solar-amber');
+                idxSpan.classList.add('text-dark-on-surface-variant');
+              }
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

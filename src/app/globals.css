@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+:root {
+  /* Core Palette */
+  --color-warm-ivory: #F4F1EA;
+  --color-soft-sand: #EBE6DC;
+  --color-obsidian-charcoal: #161514;
+  --color-stone-charcoal: #1E1B1A;
+  --color-warm-graphite: #635D58;
+  --color-subdued-graphite: #57524E;
+  --color-solar-amber: #F9B800;
+  --color-freijo-wood: #C49664;
+  --color-hairline-stone: #DED9CF;
+  --color-dark-hairline: #32302F;
+
+  /* Light Surface Semantic Tokens */
+  --color-light-surface: #F6F0ED;
+  --color-light-on-surface: #1E1B1A;
+  --color-light-surface-container: #EBE6DC;
+  --color-light-on-surface-container: #1E1B1A;
+  --color-light-on-surface-variant: #635D58;
+  --color-light-primary: #161514;
+  --color-light-on-primary: #F4F1EA;
+  --color-light-accent: #F9B800;
+  --color-light-on-accent: #161514;
+  --color-light-outline: #DED9CF;
+
+  /* Dark Surface Semantic Tokens */
+  --color-dark-surface: #161514;
+  --color-dark-on-surface: #F4F1EA;
+  --color-dark-surface-container: #1E1B1A;
+  --color-dark-on-surface-container: #F4F1EA;
+  --color-dark-on-surface-variant: #AEAAA9;
+  --color-dark-outline: #32302F;
+
+  /* Spacing Tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 64px;
+  --spacing-section-md: 96px;
+  --spacing-section-lg: 128px;
+  --spacing-page-margin: 48px;
+
+  /* Radii & Elevation */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --shadow-elevated: 0 16px 40px -12px rgba(22, 21, 20, 0.12);
+}
+
+@theme inline {
+  --font-sans: var(--font-plus-jakarta-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-warm-ivory: var(--color-warm-ivory);
+  --color-soft-sand: var(--color-soft-sand);
+  --color-obsidian-charcoal: var(--color-obsidian-charcoal);
+  --color-stone-charcoal: var(--color-stone-charcoal);
+  --color-warm-graphite: var(--color-warm-graphite);
+  --color-subdued-graphite: var(--color-subdued-graphite);
+  --color-solar-amber: var(--color-solar-amber);
+  --color-freijo-wood: var(--color-freijo-wood);
+  --color-hairline-stone: var(--color-hairline-stone);
+  --color-dark-hairline: var(--color-dark-hairline);
+
+  --color-light-surface: var(--color-light-surface);
+  --color-light-on-surface: var(--color-light-on-surface);
+  --color-light-surface-container: var(--color-light-surface-container);
+  --color-light-on-surface-container: var(--color-light-on-surface-container);
+  --color-light-on-surface-variant: var(--color-light-on-surface-variant);
+  --color-light-primary: var(--color-light-primary);
+  --color-light-on-primary: var(--color-light-on-primary);
+  --color-light-accent: var(--color-light-accent);
+  --color-light-on-accent: var(--color-light-on-accent);
+  --color-light-outline: var(--color-light-outline);
+
+  --color-dark-surface: var(--color-dark-surface);
+  --color-dark-on-surface: var(--color-dark-on-surface);
+  --color-dark-surface-container: var(--color-dark-surface-container);
+  --color-dark-on-surface-container: var(--color-dark-on-surface-container);
+  --color-dark-on-surface-variant: var(--color-dark-on-surface-variant);
+  --color-dark-outline: var(--color-dark-outline);
+
+  --spacing-gutter-xs: var(--spacing-gutter-xs);
+  --spacing-gutter-sm: var(--spacing-gutter-sm);
+  --spacing-gutter-md: var(--spacing-gutter-md);
+  --spacing-gutter-lg: var(--spacing-gutter-lg);
+  --spacing-gutter-xl: var(--spacing-gutter-xl);
+  --spacing-section-sm: var(--spacing-section-sm);
+  --spacing-section-md: var(--spacing-section-md);
+  --spacing-section-lg: var(--spacing-section-lg);
+  --spacing-page-margin: var(--spacing-page-margin);
+
+  --radius-none: var(--radius-none);
+  --radius-xs: var(--radius-xs);
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+
+  --shadow-elevated: var(--shadow-elevated);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
