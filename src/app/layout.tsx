@@ -43,6 +43,7 @@ export default function RootLayout({
   return (
     <html
       lang="pt-BR"
+      suppressHydrationWarning
       className={`${plusJakartaSans.variable} ${instrumentSerif.variable} ${jetBrainsMono.variable}`}
     >
       <body className="min-h-screen bg-light-surface font-sans text-light-on-surface antialiased">

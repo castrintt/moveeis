@@ -50,10 +50,10 @@ export function SiteHeader({ navItems, cta }: SiteHeaderProps) {
           <span>mov</span>
           <span>e</span>
           <span
-            className="inline-flex h-[1.02em] w-[1.02em] translate-y-[0.08em] items-center justify-center rounded-full bg-solar-amber transition-transform duration-200 group-hover:-rotate-6"
+            className="inline-flex h-[1.05em] w-[1.05em] translate-y-[0.06em] items-center justify-center rounded-full bg-solar-amber transition-transform duration-200 group-hover:-rotate-6"
             aria-hidden="true"
           >
-            <span className="inline-block -rotate-12 font-sans text-[0.88em] font-bold leading-none text-white">
+            <span className="inline-block -translate-y-[0.03em] -rotate-[14deg] font-sans text-[0.92em] font-extrabold leading-none text-white">
               e
             </span>
           </span>

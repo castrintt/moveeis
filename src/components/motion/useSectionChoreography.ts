@@ -237,25 +237,43 @@ export function useSectionChoreography(
           const finalText = el.textContent ?? "";
           const state = { value: 0 };
 
-          gsap.to(state, {
-            value: target,
-            duration: 1.3,
-            ease: "power3.out",
-            scrollTrigger: {
-              trigger: "#resultados",
-              start: "top 80%",
-              once: true,
-            },
-            onUpdate: () => {
-              const formatted =
-                decimals > 0
-                  ? state.value.toFixed(decimals).replace(".", ",")
-                  : String(Math.round(state.value));
-              el.textContent = `${prefix}${formatted}${suffix}`;
-            },
-            onComplete: () => {
-              el.textContent = finalText;
-            },
+          const renderValue = (val: number) => {
+            const formatted =
+              decimals > 0
+                ? val.toFixed(decimals).replace(".", ",")
+                : String(Math.round(val));
+            el.textContent = `${prefix}${formatted}${suffix}`;
+          };
+
+          const playCounter = () => {
+            gsap.killTweensOf(state);
+            state.value = 0;
+            renderValue(0);
+            gsap.to(state, {
+              value: target,
+              duration: 1.3,
+              ease: "power3.out",
+              onUpdate: () => renderValue(state.value),
+              onComplete: () => {
+                el.textContent = finalText;
+              },
+            });
+          };
+
+          const resetCounter = () => {
+            gsap.killTweensOf(state);
+            state.value = 0;
+            renderValue(0);
+          };
+
+          ScrollTrigger.create({
+            trigger: el,
+            start: "top 90%",
+            end: "bottom 10%",
+            onEnter: playCounter,
+            onEnterBack: playCounter,
+            onLeave: resetCounter,
+            onLeaveBack: resetCounter,
           });
         });
 

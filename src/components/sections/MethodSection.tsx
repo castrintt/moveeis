@@ -35,11 +35,28 @@ export function MethodSection({
   chapters,
 }: MethodSectionProps) {
   const [activeId, setActiveId] = useState<string>(chapters[0]?.id ?? "01");
+  const [mobileModalOpen, setMobileModalOpen] = useState(false);
   const chaptersListRef = useRef<HTMLDivElement>(null);
   const progressLineRef = useRef<HTMLDivElement>(null);
   const previewImageWrapRef = useRef<HTMLDivElement>(null);
   const activeChapter =
     chapters.find((chapter) => chapter.id === activeId) ?? chapters[0];
+
+  useEffect(() => {
+    if (!mobileModalOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setMobileModalOpen(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [mobileModalOpen]);
+
+  const handleChapterClick = (chapterId: string) => {
+    setActiveId(chapterId);
+    if (window.matchMedia("(max-width: 1023px)").matches) {
+      setMobileModalOpen(true);
+    }
+  };
 
   useEffect(() => {
     const listEl = chaptersListRef.current;
@@ -182,7 +199,7 @@ export function MethodSection({
                   data-method-chapter={chapter.id}
                   aria-selected={isActive}
                   aria-controls="method-preview-panel"
-                  onClick={() => setActiveId(chapter.id)}
+                  onClick={() => handleChapterClick(chapter.id)}
                   className="group flex w-full flex-col gap-gutter-md py-gutter-xl text-left transition-colors"
                 >
                   <div className="flex items-baseline justify-between gap-gutter-md">
@@ -223,7 +240,7 @@ export function MethodSection({
           </div>
 
           {activeChapter && (
-            <div className="lg:sticky lg:top-28 lg:col-span-5">
+            <div className="hidden lg:sticky lg:top-28 lg:col-span-5 lg:block">
               <article
                 id="method-preview-panel"
                 role="tabpanel"
@@ -275,6 +292,61 @@ export function MethodSection({
           )}
         </div>
       </Container>
+
+      {mobileModalOpen && activeChapter && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="modal-chapter-title"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm lg:hidden"
+          onClick={() => setMobileModalOpen(false)}
+        >
+          <article
+            className="relative max-h-[90vh] w-full max-w-md overflow-y-auto rounded-md border border-dark-outline bg-dark-surface-container"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              aria-label="Fechar detalhes do capítulo"
+              onClick={() => setMobileModalOpen(false)}
+              className="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full border border-dark-outline bg-dark-surface/90 font-mono text-base text-dark-on-surface transition-colors hover:border-solar-amber hover:text-solar-amber"
+            >
+              ×
+            </button>
+            <div className="relative">
+              <div className="relative h-64 w-full overflow-hidden">
+                <Image
+                  src={activeChapter.imageSrc || imageSrc}
+                  alt={activeChapter.imageAlt || imageAlt}
+                  fill
+                  sizes="100vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="flex items-center justify-between border-b border-dark-outline px-gutter-lg pb-gutter-sm pt-gutter-lg">
+                <span className="font-mono text-xs font-medium uppercase tracking-[1.1px] tabular-nums text-solar-amber">
+                  CAPÍTULO {activeChapter.number} / 04
+                </span>
+                <span className="font-mono text-xs font-medium uppercase tracking-[1.1px] text-dark-on-surface-variant">
+                  {previewSubtitle}
+                </span>
+              </div>
+            </div>
+            <div className="flex flex-col gap-gutter-sm p-gutter-lg">
+              <Heading
+                as="h4"
+                id="modal-chapter-title"
+                className="font-sans text-[22px] font-semibold leading-[28px] tracking-[-0.4px] text-dark-on-surface"
+              >
+                {activeChapter.title}
+              </Heading>
+              <p className="text-pretty font-sans text-[15px] leading-[24px] text-dark-on-surface-variant">
+                {activeChapter.description}
+              </p>
+            </div>
+          </article>
+        </div>
+      )}
     </Section>
   );
 }
